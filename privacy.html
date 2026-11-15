@@ -20,7 +20,7 @@
 </div></header>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2 October 2026</p>
+<p class="meta">Last updated: 15 November 2026</p>
 
 <p>Bivouac is an Android app for planning and logging multi-day hikes, published by Sébastien Raison. This policy applies to every version of the app, whether installed from Google Play, F-Droid or GitHub.</p>
 
@@ -45,7 +45,7 @@
 <p>The only positions the app handles are those contained in the files you give it: the points of a GPX track, and the GPS position stored in a photo.</p>
 
 <h2>Network connections</h2>
-<p>Bivouac connects to the internet for one purpose: downloading map tiles. These connections use HTTPS. They go directly from your device to the map provider, never through the developer.</p>
+<p>Bivouac connects to the internet for two purposes: downloading map tiles and, on request, the elevation data of a track. These connections use HTTPS. They go directly from your device to the service concerned, never through the developer.</p>
 <div class="table">
 <table>
   <thead><tr><th>Service</th><th>When</th><th>What the service can see</th></tr></thead>
@@ -53,20 +53,24 @@
     <tr><td>OpenTopoMap<br>default map</td><td>Whenever a map is displayed</td><td>Your IP address, the map area you are viewing, the name of the app</td></tr>
     <tr><td>OpenStreetMap<br>Standard layer</td><td>Only if you select this layer</td><td>Same as above</td></tr>
     <tr><td>Esri World Imagery<br>satellite layer</td><td>Only if you select this layer</td><td>Same as above</td></tr>
+    <tr><td>Copernicus GLO-30<br>estimated elevation</td><td>Only on request, for a track without elevation</td><td>Same as above</td></tr>
   </tbody>
 </table>
 </div>
 <p>Downloaded tiles are kept in a cache on your device, which reduces later requests.</p>
 <p>The weather button opens the Meteoblue website in your browser, for coordinates rounded to two decimals (about one kilometre). Nothing is sent until you tap that button. From there on, the Meteoblue website applies its own policy.</p>
-<p>Esri and Meteoblue are non-free services. A single switch in Settings, “Disable non-free features”, turns both off.</p>
+<p>Esri, Meteoblue and estimated elevation (Copernicus) are non-free services. A single switch in Settings, “Disable non-free features”, turns all three off.</p>
 <p>These services are run by third parties and have their own privacy policies: <a href="https://opentopomap.org/about">OpenTopoMap</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>, <a href="https://www.esri.com/en-us/privacy/overview">Esri</a>, <a href="https://www.meteoblue.com">Meteoblue</a>.</p>
+
+<h2>Route creation</h2>
+<p>The points placed on the map are passed to the BRouter app installed on the same device, which calculates the route. Bivouac sends these points to no server. Downloads made by BRouter are BRouter's own.</p>
 
 <h2>Permissions</h2>
 <div class="table">
 <table>
   <thead><tr><th>Permission</th><th>Why</th></tr></thead>
   <tbody>
-    <tr><td>Internet, network state</td><td>Download map tiles</td></tr>
+    <tr><td>Internet, network state</td><td>Download map tiles and elevation data</td></tr>
     <tr><td>Read images</td><td>Let you choose the photos to attach to a hike. On Android 14 and later, access limited to the photos you select is supported</td></tr>
     <tr><td>Media location</td><td>Read the GPS position stored in a photo, to place it on the track</td></tr>
   </tbody>
